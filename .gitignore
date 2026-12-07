@@ -1,0 +1,45 @@
+# Binaries and executables
+/rompatch
+rompatch.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.tmp
+
+# Build output
+/bin/
+/dist/
+
+# Test & coverage artifacts
+*.test
+*.out
+*.prof
+coverage.*
+*.cover
+
+# macOS metadata & artifacts
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment / secrets
+.env
+.env.*
+
+# Local planning & scratch files
+task*.md

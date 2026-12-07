@@ -1,0 +1,1 @@
+After you changed the software make sure to keep help and readme.md up to date.
